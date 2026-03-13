@@ -1,0 +1,27 @@
+.App {
+  font-family: Arial, sans-serif;
+  padding: 2rem;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.todo input {
+  padding: 0.5rem;
+  width: 70%;
+  margin-right: 0.5rem;
+}
+
+.todo button {
+  padding: 0.4rem 0.8rem;
+}
+
+.todo ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem 0;
+}
